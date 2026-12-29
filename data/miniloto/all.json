@@ -1,6 +1,19 @@
 [
   {
     "type": "miniloto",
+    "round": 1419,
+    "date": "2026-12-29",
+    "numbers": [
+      2,
+      18,
+      21,
+      24,
+      28
+    ],
+    "bonus": 19
+  },
+  {
+    "type": "miniloto",
     "round": 1418,
     "date": "2026-12-22",
     "numbers": [
@@ -1285,18 +1298,5 @@
       31
     ],
     "bonus": 15
-  },
-  {
-    "type": "miniloto",
-    "round": 1312,
-    "date": "2024-12-03",
-    "numbers": [
-      10,
-      12,
-      13,
-      21,
-      31
-    ],
-    "bonus": 23
   }
 ]
